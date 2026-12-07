@@ -5,11 +5,11 @@
   const base = document.body.dataset.base || './';
   const prefix = {home: 'home', learnercue: 'lc', pisa2022: 'pisa', imprint: 'imprint', privacy: 'privacy'}[page];
   const storageKey = 'tony-willert-portfolio-language';
-  let language = 'en';
+  let language = 'de';
   const query = new URL(location.href).searchParams.get('lang');
   let stored = null;
   try { stored = localStorage.getItem(storageKey); } catch (_) {}
-  language = ['en', 'de'].includes(query) ? query : (['en', 'de'].includes(stored) ? stored : 'en');
+  language = ['en', 'de'].includes(query) ? query : (['en', 'de'].includes(stored) ? stored : 'de');
 
   function setLanguage(next, updateURL) {
     if (!translations[next]) return;
