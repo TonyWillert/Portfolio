@@ -1,8 +1,8 @@
 # Tony Willert
 
-**Educational research and data analytics**
+**Coaching, tutoring and teaching in statistics, R and empirical methods**
 
-I combine a background in education with Python, statistics, and machine learning. My projects turn data into findings that people can understand and tools they can explore.
+My current focus is German-language coaching, tutoring and teaching. I combine an M.A. in Educational Sciences with experience in higher education, evaluation and working with data. The research and application projects below remain examples of my subject knowledge, approach and documented limitations.
 
 ## Selected projects
 
